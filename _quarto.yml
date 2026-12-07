@@ -1,0 +1,11 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - "index.qmd"
+website:
+  title: "David O'Gara"
+  navbar:
+    left:
+      - text: "Welcome"
+        href: index.html

@@ -1,0 +1,13 @@
+## Welcome
+
+I am a postdoc at Argonne National Lab with the [Decision and Infrastructure Sciences division](https://www.anl.gov/dis). I am also affiliated with the Univeristy of Chicago as a postdoc-at-large via the [Consortium for Advanced Science and Engineering](https://case.research.uchicago.edu/). I am advised by [Jonathan Ozik](https://www.anl.gov/profile/jonathan-ozik).
+
+
+I am a computational statistician, with a particular focus on modeling complex computer simulations, especially in healthcare applications such as epidemiology. Simulation is one of the principal paradigms of modern scientific inquiry, but calibrating simulations to observed data and exploring their high-dimensional parameter spaces remains challenging. Further, simulation models are increasingly used to support decision-making, so a comprehensive treatment of their myriad uncertainties is critical.
+
+I received my PhD in Computational and Data Sciences from Washington University in St. Louis in August 2025, where I worked with [Ross Hammond](https://publichealth.washu.edu/faculty/ross-hammond/). Previously, I worked as an economic and healthcare outcomes consultant, and before that, did my BS and MS in Systems Science and Engineering at Washington Univeristy in St. Louis.
+
+You can find some of my information here:
+
+*   [Google Scholar](https://scholar.google.com/citations?user=6bAfLfUAAAAJ&hl=en&oi=ao)
+*   [Github](https://github.com/davidogara/)
